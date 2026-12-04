@@ -79,3 +79,10 @@ Ich habe zuerst ein wenig Videos und Tutorials angeschaut, um die Codes besser z
 
 ### Reflexion
  Heute konnte ich 162_1742 und 162_1743 lösen und abschliessen also ich hatte  eigentlich keinen Zeitdruck und habe es auch gut verstanden den Auftrag und die Informationen allgemein. Leider hatte ich nicht genug Zeit, um an der Präsentation richtig arbeiten zu können aber ich konnte trotzdem anfangen etwas Brainstormen und ein bisschen daran arbeiten. Ich muss mir auf jeden Fall die Zeit deutlich besser einteilen, sodass ich genug Zeit für alle Sachen habe
+
+ 
+### Planung 04.12.2026
+-Modul 162 LA_6954
+-Modul 162 LA_6955
+-Unity Spiel weiterarbeiten
+
