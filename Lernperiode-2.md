@@ -86,3 +86,9 @@ Ich habe zuerst ein wenig Videos und Tutorials angeschaut, um die Codes besser z
 -Modul 162 LA_6955
 -Unity Spiel weiterarbeiten
 
+### Reflexion
+-Heute konnte ich mit keinem Zeitstress alles machen und habe auch alles verstanden. Ich konnte sogar ein bisschen an meinem Unity Game arbeiten und daraus etwas lernen. Somit habe ich im Modul 162 ziemlich aufgeholt eigentlich und habe es dazu noch sehr gut gecheckt, worauf ich stolz bin.
+
+### Planung 11.12.2026
+
+
